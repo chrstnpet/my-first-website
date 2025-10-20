@@ -1,0 +1,48 @@
+/* Individual Review Pages Stuff*/
+
+.review-page {
+    display: flex;
+    justify-content: center;
+    padding: 3rem 1rem 6rem 1rem; /* bottom padding so footer doesn’t overlap */
+}
+
+.review-content {
+    background: #fffdfa;
+    border: 4px solid salmon;
+    border-radius: 16px;
+    max-width: 800px;
+    width: 100%;
+    padding: 2.5rem;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    line-height: 1.8;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+
+    img {
+        display: block;
+        margin: 0 auto; /* Centers image horizontally */
+        width: 20%;
+        border-radius: 10px;
+    }
+
+    p {
+        padding-left: 0;
+        padding-right: 0;
+        text-align: justify;
+    }
+
+    ul li {
+        margin-left: 10%;
+        margin-top: 1%;
+    }
+
+    p, h3, h4 {
+        margin-top: 1.5%;
+    }
+
+    blockquote {
+        text-align: center;
+        padding: 5%;
+        font-family: 'Style';
+        font-size: 1.5rem;
+    }
+}

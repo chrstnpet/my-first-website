@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <meta name="keywords" content="HTML, CSS, JavaScript, Books, Games, Movies, Series, Review, Blog">
+        <meta name="author" content="Christina Petsa">
+
+        <title>Home</title>
+
+        <link href="../CSS/style.css" type="text/css" rel="stylesheet">
+        <link href="../CSS/reviewspage.css" type="text/css" rel="stylesheet">
+        <!-- Linking icons -->
+        <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=arrow_forward" />
+    </head>
+    <body>
+        <header class="header">
+            <a href="./index.html"><img class="logo_image" src="../Images/logo2.png" alt="Read or Rage logo. Click for homepage."></a>
+
+            <input type="checkbox" id="check">
+            <label for="check" class="icons">
+                <i class='bx bx-menu' id="menu-icon"></i>
+                <i class='bx bx-x' id="close-icon"></i>
+            </label>
+
+            <nav class="navbar">
+                <a href="./index.html">Home</a>
+                <a href="./about.html">About</a>
+                <a href="./contact.html">Contact</a>
+                <a href="./reviews.html">Reviews</a>
+            </nav>
+        </header>
+
+        <a href="./reviews.html"><button class="regular-btn">Review Categories</button></a>
+
+        <main class="reviews-container">
+            <a href="./GameReviews/witcher3.html" class="review-card">
+                <img src="../Images/Witcher3.jpg" alt="The Witcher 3 cover">
+                <div class="review-info">
+                    <h3>Page or Rage Game Review: <br> <i>The Witcher 3: Wild Hunt</i></h3>
+                    <br>
+                    <p>There are games that entertain you, and then there’s <i>The Witcher 3</i>...</p>
+                </div>
+            </a>
+
+            <a href="./GameReviews/veilguard.html" class="review-card">
+                <img src="../Images/veilguardcover.png" alt="Dragon Age The Veilguard cover">
+                <div class="review-info">
+                    <h3>Page or Rage Game Review:<br> <i>Dragon Age The Veilguard</i></h3>
+                    <br>
+                    <p>I wanted to love this game. I really did...</p>
+                </div>
+            </a>
+        </main>
+
+        <footer>&copy; 2025 <b>Page or Rage</b> | All Rights Reserved</footer>
+    </body>

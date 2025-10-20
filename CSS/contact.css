@@ -1,0 +1,88 @@
+.contact-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2rem;
+    padding: 5%;
+}
+
+/* Contact us section */
+
+.contact-info {
+    flex: 1;
+    max-width: 400px;
+    line-height: 1.8;
+    text-align: center;
+
+    p, #icons-social {
+        margin-top: 5%;
+    }
+
+    a {
+        color: rgb(252, 66, 46);
+    }
+}
+
+#icons-social img {
+        margin-right: 1.5%;
+        width: 5%;
+        min-width: 20px;
+        transition: transform 0.2 ease;
+}
+
+#icons-social img:hover {
+    transform: scale(1.2);    
+}
+
+/* Form section*/
+
+.contact-form {
+    background-color: papayawhip;
+    border-radius: 10px;
+    padding: 3%;
+
+    form {
+        display: flex;
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    input, textarea {
+        padding: 0.5rem;
+        border: 2px solid lightsalmon;
+        border-radius: 10px;
+        font-size: 1rem;
+        width: 100%;
+    }
+
+    input:focus, textarea:focus {
+        outline: none;
+        border-color: red;
+        background-color: white;
+    }
+
+    h3 {
+        margin-top: 3%;
+        font-family: 'Style';
+        font-size: 2rem;
+        color: salmon;
+    }
+}
+
+@media (max-width: 768px) {
+    .contact-container {
+        flex-direction: column;
+        align-items: center;
+        gap: 2rem;
+    }
+
+    .contact-info, .contact-form {
+        max-width: 90%;
+        text-align: center;
+    }
+
+    #icons-social img {
+        width: 5%;
+        min-width: 25px;
+    }
+ }
